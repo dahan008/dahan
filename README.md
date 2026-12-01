@@ -1,31 +1,30 @@
 # 隔夜套利法选股器 · A股尾盘8条筛选 + 持仓分析（单文件零依赖）
 
-![免费](https://img.shields.io/badge/价格-免费-green.svg) ![平台](https://img.shields.io/badge/平台-Windows%20%7C%20macOS%20%7C%20Android-lightgrey.svg) ![技术栈](https://img.shields.io/badge/技术栈-HTML%20%7C%20JavaScript-orange.svg) ![数据](https://img.shields.io/badge/市场-A股-blue.svg)
+![免费](https://img.shields.io/badge/价格-免费-green.svg)
+
+
+
+![平台](https://img.shields.io/badge/平台-Windows%20%7C%20macOS%20%7C%20Android-lightgrey.svg)
+
+
+
+![技术栈](https://img.shields.io/badge/技术栈-HTML%20%7C%20JavaScript-orange.svg)
+
+![数据](https://img.shields.io/badge/市场-A股-blue.svg)
 
 把「隔夜套利法」的 8 条规则做成可调参数的筛选器，覆盖沪深主板、科创板、创业板、北交所约 5900 只股票；另带分时图/公告一键核对、14:29 尾盘闹钟、个股六维打分报告。全部装在一个 `index.html` 里，浏览器打开即用，电脑手机都能跑，不用装 Python、不用装 Node、不用配服务器。
 
 > 本工具只做条件筛选和规则化分析，不预测涨跌、不给买卖点、不构成投资建议。
 
-<!--
-维护者备忘（发布前处理）：
-1. 在仓库 Settings → Pages → Source 选 main/root → Save，开启后把下面的在线演示链接取消注释。
-2. 截三张图放到仓库 docs/ 目录，命名 01-screener.png、02-result.png、03-analysis.png，然后把下方图片区块的注释去掉。
-3. 仓库 topics 建议填：a-share, stock-screener, chinese-stock, 量化选股, 股票, javascript, html, single-file
--->
-
-<!-- 在线演示：开启 GitHub Pages 后取消下面这行注释
-[在线演示](https://dahan008.github.io/dahan/) · [下载 index.html](https://github.com/dahan008/dahan/raw/main/index.html)
--->
+**[在线演示](https://dahan008.github.io/dahan/)**（点开直接用） · [下载 index.html](https://github.com/dahan008/dahan/raw/main/index.html)
 
 ---
 
 ## 界面预览
 
-<!-- 放好截图后删除本注释，启用下面三行
-![选股设置面板](docs/01-screener.png)
-![筛选结果与一键核对](docs/02-result.png)
-![个股分析报告](docs/03-analysis.png)
--->
+![选股设置面板](01-screener.png)
+
+![个股分析报告](03-analysis.png)
 
 界面包含五个面板：选股设置、筛选结果、看图指南、14:29 闹钟、个股持仓分析。全部参数都能微调，滑块和数字框双向联动。
 
